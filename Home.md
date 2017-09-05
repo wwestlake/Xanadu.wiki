@@ -1,6 +1,9 @@
 # Welcome to the Xanadu wiki!
 Xanadu is an experimental game engine using OpenGL and boost.  It is currently designed for use in windows, a future port to other platforms may be considered.
 
+## Status
+Currently under initial development (not functioning)
+
 ## Overview
 
 1. GlApp
